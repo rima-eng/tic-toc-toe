@@ -1,0 +1,151 @@
+:root {
+  --bg: #0f1724;
+  --card: #0b1220;
+  --accent: #10b981;
+  --accent-2: #60a5fa;
+  --muted: #94a3b8;
+  --glass: rgba(255,255,255,0.04);
+}
+* { box-sizing: border-box }
+html, body { height: 100% }
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: linear-gradient(180deg, var(--bg), #071022);
+  color: #e6eef8;
+  display: flex; align-items: center; justify-content: center;
+  padding: 24px;
+}
+
+.wrap {
+  width: min(920px, 98vw);
+  background: rgba(255,255,255,0.02);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+  display: grid; grid-template-columns: 1fr 340px; gap: 18px;
+}
+
+.board-card {
+  padding: 16px; background: var(--card); border-radius: 12px;
+  display: flex; flex-direction: column; gap: 14px;
+}
+
+.header { display: flex; justify-content: space-between; align-items: center }
+.title { font-size: 18px; font-weight: 600 }
+.subtitle { color: var(--muted); font-size: 13px }
+
+.board {
+  display: grid; grid-template-columns: repeat(3,1fr); gap: 10px;
+  width: 100%; aspect-ratio: 1/1;
+}
+.cell {
+  background: var(--glass); border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: clamp(28px,6vw,64px);
+  font-weight: 700; color: #e6eef8;
+  user-select: none; touch-action: manipulation;
+  transition: transform .12s ease, background .12s ease;
+}
+.cell:active { transform: scale(.98) }
+.cell.x { color: #f97316 }
+.cell.o { color: #60a5fa }
+.cell.win { box-shadow: 0 6px 18px rgba(96,165,250,0.12) }
+
+.sidebar {
+  padding: 16px; background: var(--card); border-radius: 12px;
+  display: flex; flex-direction: column; gap: 12px;
+}
+.score { display: flex; gap: 8px; justify-content: space-between }
+.pill { background: rgba(255,255,255,0.03); padding: 10px; border-radius: 10px }
+
+button {
+  cursor: pointer; border: 0; padding: 10px 12px; border-radius: 10px;
+  font-weight: 600; background: linear-gradient(90deg,var(--accent),var(--accent-2));
+  color: #021022;
+}
+button.ghost { background: transparent; color: var(--accent); border: 1px solid rgba(255,255,255,0.1) }
+
+.muted { color: var(--muted); font-size: 13px }
+
+@media (max-width: 880px) {
+  .wrap { grid-template-columns: 1fr }
+  .sidebar { order: 2 }
+  .board-card { order: 1 }
+}
+:root {
+  --bg: #0f1724;
+  --card: #0b1220;
+  --accent: #10b981;
+  --accent-2: #60a5fa;
+  --muted: #94a3b8;
+  --glass: rgba(255,255,255,0.04);
+}
+* { box-sizing: border-box }
+html, body { height: 100% }
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  background: linear-gradient(180deg, var(--bg), #071022);
+  color: #e6eef8;
+  display: flex; align-items: center; justify-content: center;
+  padding: 24px;
+}
+
+.wrap {
+  width: min(920px, 98vw);
+  background: rgba(255,255,255,0.02);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+  display: grid; grid-template-columns: 1fr 340px; gap: 18px;
+}
+
+.board-card {
+  padding: 16px; background: var(--card); border-radius: 12px;
+  display: flex; flex-direction: column; gap: 14px;
+}
+
+.header { display: flex; justify-content: space-between; align-items: center }
+.title { font-size: 18px; font-weight: 600 }
+.subtitle { color: var(--muted); font-size: 13px }
+
+.board {
+  display: grid; grid-template-columns: repeat(3,1fr); gap: 10px;
+  width: 100%; aspect-ratio: 1/1;
+}
+.cell {
+  background: pink; /* box background color updated to pink */
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: clamp(28px,6vw,64px);
+  font-weight: 700; color: #021022;
+  user-select: none; touch-action: manipulation;
+  transition: transform .12s ease, background .12s ease;
+}
+.cell:active { transform: scale(.98) }
+.cell.x { color: #f97316 }
+.cell.o { color: #2563eb }
+.cell.win { box-shadow: 0 6px 18px
+.cell {
+  background: orange; /* changed from var(--glass) to orange */
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(28px,6vw,64px);
+  font-weight: 700;
+  color: #e6eef8;
+  user-select: none;
+  touch-action: manipulation;
+  transition: transform .12s ease, background .12s ease;
+}
+.cell:active { transform: scale(.98) }
+
+/* Restart button styling */
+#restart {
+  background: linear-gradient(90deg, #f97316, #fb923c); /* nice orange gradient */
+  color: white;
+  font-weight: 700;
+  margin-top: 12px;
+}

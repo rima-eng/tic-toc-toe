@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Responsive Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <section class="board-card" aria-labelledby="game-title">
+      <div class="header">
+        <div>
+          <div id="game-title" class="title">Tic-Tac-Toe</div>
+          <div class="subtitle">Play locally — tap a square to mark. Mobile responsive.</div>
+        </div>
+        <div class="turn" aria-live="polite"><strong id="turn-indicator">X</strong> <span class="muted">to move</span></div>
+      </div>
+
+      <div id="board" class="board" role="grid" aria-label="Tic Tac Toe board"></div>
+
+      <div class="muted" id="message" aria-live="polite"></div>
+    </section>
+
+    <aside class="sidebar" aria-label="Game controls">
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <div style="font-weight:700">Score</div>
+          <div class="muted" style="font-size:12px">Local</div>
+        </div>
+        <div class="score">
+          <div class="pill">X: <span id="score-x">0</span></div>
+          <div class="pill">Draws: <span id="score-d">0</span></div>
+          <div class="pill">O: <span id="score-o">0</span></div>
+        </div>
+      </div>
+
+      <div style="margin-top:6px">
+        <div style="font-weight:700;margin-bottom:6px">Options</div>
+        <div class="controls">
+          <button id="restart">Restart Round</button>
+          <button id="reset" class="ghost">Reset Scores</button>
+          <button id="swap" class="ghost">Swap Sides</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
